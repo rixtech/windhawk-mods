@@ -153,10 +153,6 @@ Instead of an executable, the **Command** field can run built-in File Explorer a
 
 * `internal:TogglePreview` - toggles the Preview pane.
 * `internal:ToggleDetails` - toggles the Details pane.
-* `internal:ViewExtraLargeIcons` - switches to Extra Large icons view.
-* `internal:ViewLargeIcons` - switches to Large icons view.
-* `internal:ViewMediumIcons` - switches to Medium icons view.
-* `internal:ViewSmallIcons` - switches to Small icons view.
 * `internal:OpenWith` - opens the native Windows "How do you want to open this file?" application chooser dialog for the selected file.
 * `internal:FolderOptions` - opens the classic Folder Options control panel dialog.
 * `internal:CopyPath` - copies the full paths of the selected items to the
@@ -169,6 +165,10 @@ Instead of an executable, the **Command** field can run built-in File Explorer a
   and ready to be renamed.
 * `internal:NewFile` - creates a new empty file the same way.
 * `internal:Refresh` - refreshes the current folder.
+* `internal:ViewExtraLargeIcons` - show extra large icons in the file view.
+* `internal:ViewLargeIcons` - show large icons in the file view.
+* `internal:ViewMediumIcons` - show medium icons in the file view.
+* `internal:ViewSmallIcons` - show small icons in the file view.
 
 For `NewFolder` and `NewFile`, the **Parameters** field sets the name, e.g.
 `Notes $YYYY-$MM-$DD.md` (the [filename variables](#filename-variables) of
@@ -443,10 +443,11 @@ File Explorer report the island's XAML root to a hooked handler.
         The executable to run. For dropdown menus it's only used as an icon
         source. Alternatively, an internal command with the internal: or int:
         prefix (case-insensitive): internal:TogglePreview,
-        internal:ToggleDetails, internal:ViewExtraLargeIcons, internal:ViewLargeIcons, internal:ViewMediumIcons, internal:ViewSmallIcons,
-        internal:FolderOptions, internal:OpenWith,
+        internal:ToggleDetails, internal:FolderOptions, internal:OpenWith,
         internal:CopyPath, internal:CopyName, internal:CopyDir,
-        internal:NewFolder, internal:NewFile or internal:Refresh. For
+        internal:NewFolder, internal:NewFile, internal:Refresh,
+        internal:ViewExtraLargeIcons, internal:ViewLargeIcons,
+        internal:ViewMediumIcons or internal:ViewSmallIcons. For
         NewFolder and NewFile, the parameters set the name.
     - parameters: -d "%path%"
       $name: Parameters
