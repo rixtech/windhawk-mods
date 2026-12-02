@@ -10,7 +10,7 @@ Sending keystrokes from buttons for `Ctrl+Shift+1`, `Ctrl+Shift+2` etc was probl
 
 # Button Notes
 
-The folder [command bar buttons](./command%20bar%20buttons/) contains a sub-folder for each `single button` configuration where the button is not a simple command
+The folder [command bar buttons](./command%20bar%20buttons/) contains a sub-folder for each `single button` configuration where the button is not a simple command or otherwise non-obvious when future me is wanting to remind myself.
 
 Most buttons are found in `C:\Windows\SystemApps\MicrosoftWindows.Client.FileExp_cw5n1h2txyewy\FileExplorerExtensions\Assets\images\contrast-standard\theme-light`.
 

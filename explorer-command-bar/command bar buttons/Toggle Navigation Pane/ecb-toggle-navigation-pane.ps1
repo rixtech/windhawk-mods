@@ -1,4 +1,17 @@
+# For use with Explorer Command Bar Windhawk mod (https://windhawk.net/mods/explorer-command-bar)
+#
+# Type: Single button
+# Name: Toggle the Navigation Pane
+# Command: powershell.exe
+# Parameters: -ExecutionPolicy Bypass -NoProfile -File "C:\belfry\windhawk\ecb-toggle-navigation-pane.ps1"
+# Window style: Hidden
+# Icon: C:\icons\windows.navpane.alt.ico
+#
+# File Explorer does not have a mnemonic or keyboard accelerator to toggle the Navigation Pane
+# Copilot and I had to fool around quite a bit to get this to work.
+# 
 # Native View button must be enabled for this one to work - grrr!
+# Might break in a future Cumulative Update, time will tell
 
 Add-Type -AssemblyName UIAutomationClient
 Add-Type -AssemblyName UIAutomationTypes

@@ -1,3 +1,12 @@
+# For use with Explorer Command Bar Windhawk mod (https://windhawk.net/mods/explorer-command-bar)
+#
+# Type: Single button
+# Name: Select All
+# Command: powershell.exe
+# Parameters: -ExecutionPolicy Bypass -NoProfile -File "C:\belfry\windhawk\ecb-select-all.ps1"
+# Window style: Hidden
+# Icon: C:\icons\windows.selectall.ico
+
 Add-Type @'
 using System;
 using System.Runtime.InteropServices;
