@@ -16,6 +16,8 @@ Most buttons are found in `C:\Windows\SystemApps\MicrosoftWindows.Client.FileExp
 
 Convert from `.svg` to `.ico` at [convertico.com](https://convertico.com/image-to-ico/) and select "All sizes". My preference is to save as `.ico` files so that I don't get surprises when Microsoft change the look of File Explorer again.
 
+For fooling around with `.svg` files I've been using [Inkscape](https://inkscape.org/).
+
 # Other Icons
 
 The folder [other icons](./other%20icons/) is just a collection of converted or created icons that look a little nicer than the [Segoe Fluent](https://learn.microsoft.com/en-us/windows/apps/design/iconography/segoe-fluent-icons-font) glyphs, generally preserving the look but with a touch more colour.
