@@ -10,9 +10,9 @@ Sending keystrokes from buttons for `Ctrl+Shift+1`, `Ctrl+Shift+2` etc was probl
 
 # Button Notes
 
-The folder [command bar buttons](./command%20bar%20buttons/) contains a sub-folder for each `single button` configuration where the button is not a simple command or otherwise non-obvious when future me is wanting to remind myself.
+The folder [command bar buttons](./command%20bar%20buttons/) contains a sub-folder for each `single button` configuration where the button is not a simple command or otherwise non-obvious when future me is wanting to remind myself. Powershell scripts contain configuration notes in the comments at the top of the file.
 
-Most buttons are found in `C:\Windows\SystemApps\MicrosoftWindows.Client.FileExp_cw5n1h2txyewy\FileExplorerExtensions\Assets\images\contrast-standard\theme-light`.
+Most button images are found in `C:\Windows\SystemApps\MicrosoftWindows.Client.FileExp_cw5n1h2txyewy\FileExplorerExtensions\Assets\images\contrast-standard\theme-light`.
 
 Convert from `.svg` to `.ico` at [convertico.com](https://convertico.com/image-to-ico/) and select "All sizes". My preference is to save as `.ico` files so that I don't get surprises when Microsoft change the look of File Explorer again.
 
