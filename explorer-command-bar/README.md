@@ -22,3 +22,8 @@ For fooling around with `.svg` files I've been using [Inkscape](https://inkscape
 
 The folder [other icons](./other%20icons/) is just a collection of converted or created icons that look a little nicer than the [Segoe Fluent](https://learn.microsoft.com/en-us/windows/apps/design/iconography/segoe-fluent-icons-font) glyphs, generally preserving the look but with a touch more colour.
 
+# Identifying File Explorer control elements
+
+<https://ramensoftware.com/uwpspy>
+
+See also: Notes in [Windows 11 File Explorer Styler](https://windhawk.net/mods/windows-11-file-explorer-styler) mod
