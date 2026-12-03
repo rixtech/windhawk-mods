@@ -1287,6 +1287,7 @@ struct ManagedElement {
     bool hasOriginalSpacing = false;
     mux::Thickness originalMargin{};
     double originalMinWidth = 0;
+    double originalWidth = 0;
     bool hasOriginalLabelPosition = false;
     muxc::CommandBarLabelPosition originalLabelPosition =
         muxc::CommandBarLabelPosition::Default;
@@ -4168,20 +4169,24 @@ void ApplyItemSpacing(muxc::AppBarButton const& button,
                       bool reset) {
     mux::Thickness originalMargin;
     double originalMinWidth;
+    double originalWidth;
     {
         auto& entry = GetManagedElement(button);
         if (!entry.hasOriginalSpacing) {
             entry.originalMargin = button.Margin();
             entry.originalMinWidth = button.MinWidth();
+            entry.originalWidth = button.Width();
             entry.hasOriginalSpacing = true;
         }
         originalMargin = entry.originalMargin;
         originalMinWidth = entry.originalMinWidth;
+        originalWidth = entry.originalWidth;
     }
 
     if (reset || spacing < 0) {
         button.Margin(originalMargin);
         button.MinWidth(originalMinWidth);
+        button.Width(originalWidth);
         return;
     }
 
@@ -4191,6 +4196,10 @@ void ApplyItemSpacing(muxc::AppBarButton const& button,
     margin.Right = half;
     button.Margin(margin);
     button.MinWidth(0);
+    button.Width(button.LabelPosition() ==
+                         muxc::CommandBarLabelPosition::Collapsed
+                     ? 24
+                     : originalWidth);
 }
 
 // The dropdown chevron which File Explorer draws after the label of its New,
@@ -4529,9 +4538,9 @@ void ApplyDefaultButtonVisibility(muxc::CommandBar const& commandBar,
             auto button = entry.command.as<muxc::AppBarButton>();
             setVisibility(button, {ManagedKind::Button, entry.defaultIndex,
                                    hasNewPlusButton});
-            ApplyItemSpacing(button, itemSpacing, forceShow);
             ApplyLabelHiding(button,
                              !forceShow && hideLabels[entry.defaultIndex]);
+            ApplyItemSpacing(button, itemSpacing, forceShow);
         }
 
         prevIndex = entry.defaultIndex;
