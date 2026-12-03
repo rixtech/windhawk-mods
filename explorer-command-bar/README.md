@@ -14,7 +14,7 @@ Default button spacing
 
 24px button spacing
 
-![24px button spacing]()
+![24px button spacing](../scratch/24px-buttons.png)
 
 
 
