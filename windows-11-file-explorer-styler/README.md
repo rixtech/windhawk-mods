@@ -4,9 +4,18 @@
 
 ## Various adjustments
 
-- Hide the default Preview/Detail button (use smaller buttons in explorer-command-bar mod instead).
+- Hide the default Preview/Detail button (use smaller buttons in `explorer-command-bar` mod instead).
 - Expand address bar into the reclaimed space
 - Reduce overall height of frame container
+- Reduce command bar button width
+
+### With Styler
+
+![screenshot with styling applied](./file-explorer-styler.png)
+
+### Without Styler
+
+![screenshot with default styling](./file-explorer-default.png)
 
 ## Settings (textual mode)
 
@@ -29,9 +38,21 @@ controlStyles:
   - target: Microsoft.UI.Xaml.Controls.ScrollViewer > Microsoft.UI.Xaml.Controls.ScrollContentPresenter > Microsoft.UI.Xaml.Controls.Border > Microsoft.UI.Xaml.Controls.Grid > FileExplorerExtensions.NavigationBarControl#NavigationBarControl > Microsoft.UI.Xaml.Controls.Grid#NavigationBarControlGrid > Microsoft.UI.Xaml.Controls.Grid#FileExplorerAddressBarGrid > FileExplorerExtensions.AddressBarControl > Microsoft.UI.Xaml.Controls.Grid#PART_LayoutRoot > Microsoft.UI.Xaml.Controls.AutoSuggestBox#PART_AutoSuggestBox > Microsoft.UI.Xaml.Controls.Grid#LayoutRoot > Microsoft.UI.Xaml.Controls.TextBox#TextBox
     styles:
       - Margin=0,0,5,0
+  - target: AppBarButton
+    styles:
+      - Width=24
+  - target: AppBarButton#WindhawkActionButton_20
+    styles:
+      - Width=56
 themeResourceVariables:
   - ''
 explorerFrameContainerHeight: 120
 xamlDiagnosticsHandling: alert
 </pre>
+
+### Notes
+
+The value for target `AppBarButton` is the preferred width of regular buttons without labels or chevrons.
+
+Buttons can have individual width setting by addressing their specific target, e.g. `AppBarButton#WindhawkActionButton_20`. Use <https://ramensoftware.com/uwpspy> to determine which app bar button needs adjusting.
 

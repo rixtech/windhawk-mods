@@ -4,20 +4,6 @@
 
 Currently the mod adds internal commands for extra-large, large, medium, and small icon views. Maybe the [author](https://github.com/DanRotaru) will accept my [PR](https://github.com/DanRotaru/windhawk-mods/pull/14). (At the time I thought it better to submit a PR rather than asking for a feature).
 
----
-
-Branch `button-spacing` is work in progress. That may end up being a PR too, or I might end up using the `windows-11-file-explorer-styler` mod for that instead.
-
-Default button spacing
-
-![Default button spacing](../scratch/default-buttons.png)
-
-24px button spacing
-
-![24px button spacing](../scratch/24px-buttons.png)
-
-
-
 ## Note to self
 
 Sending keystrokes from buttons for `Ctrl+Shift+1`, `Ctrl+Shift+2` etc was problematic, i.e. the focus moved to the Command Bar and selecting the File Pane with Powershell is brittle and likely to break in a future Cumulative Update. Adding internal commands seemed more robust. We'll see what the author says.
@@ -26,11 +12,19 @@ Sending keystrokes from buttons for `Ctrl+Shift+1`, `Ctrl+Shift+2` etc was probl
 
 The folder [command bar buttons](./command%20bar%20buttons/) contains a sub-folder for each `single button` configuration where the button is not a simple command or otherwise non-obvious when future me is wanting to remind myself. Powershell scripts contain configuration notes in the comments at the top of the file.
 
+## File Explorer default button images
 Most button images are found in `C:\Windows\SystemApps\MicrosoftWindows.Client.FileExp_cw5n1h2txyewy\FileExplorerExtensions\Assets\images\contrast-standard\theme-light`.
+
 
 Convert from `.svg` to `.ico` at [convertico.com](https://convertico.com/image-to-ico/) and select "All sizes". My preference is to save as `.ico` files so that I don't get surprises when Microsoft change the look of File Explorer again.
 
 For fooling around with `.svg` files I've been using [Inkscape](https://inkscape.org/).
+
+## Button spacing
+
+By default File Explorer Command Bar Buttons are widely spaced for fat-fingers using touch screens with no supported way to reduce the wasted space. `explorer-command-bar` can set the spacing to 0 pixels but that doesn't help much because the AppBarButton rectangle is 40x48 which is just way too big for 24x24 icons.
+
+It is simplest to use [Windows 11 File Explorer Styler](https://windhawk.net/mods/windows-11-file-explorer-styler) to reduce the width of the AppBarButton rectangle, see the [notes](../windows-11-file-explorer-styler/README.md).
 
 # Other Icons
 
