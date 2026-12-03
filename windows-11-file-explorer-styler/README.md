@@ -9,6 +9,8 @@
 - Reduce overall height of frame container
 - Reduce command bar button width
 
+The screenshots below show the command bar buttons managed by the [explorer-command-bar](https://windhawk.net/mods/explorer-command-bar) mod with the [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu) Classic Explorer Bar beneath for comparison.
+
 ### With Styler
 
 ![screenshot with styling applied](./file-explorer-styler.png)
