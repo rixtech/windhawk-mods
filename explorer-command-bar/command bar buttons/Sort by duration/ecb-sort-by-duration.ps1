@@ -8,7 +8,7 @@
 # Command: powershell.exe
 # Parameters: -STA -ExecutionPolicy Bypass -NoProfile -File "C:\belfry\windhawk\ecb-sort-by-duration.ps1"
 # Window style: Hidden
-# Icon: Use an icon of your choice
+# Icon: C:\icons\windows.copyto.ico
 
 $interopSource = @'
 using System;
